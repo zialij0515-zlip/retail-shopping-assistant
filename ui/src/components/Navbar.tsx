@@ -24,6 +24,7 @@ import {
   Menu as MenuIcon,
   RestartAlt as RestartAltIcon,
 } from "@mui/icons-material";
+import { toast } from "react-toastify";
 import { config } from "../config/config";
 import CartPanel from "./CartPanel";
 
@@ -40,13 +41,31 @@ const Navbar: React.FC<NavbarProps> = ({
 }) => {
   const categories = config.ui.categories;
 
+  const notifyPlaceholder = (label: string) => {
+    toast.info(`${label}: this demo only ships Fashion products.`, {
+      autoClose: 2500,
+    });
+  };
+
+  const notifyMenu = () => {
+    toast.info("Menu is disabled in this demo.", { autoClose: 2500 });
+  };
+
   return (
     <div className="shopper-nav">
       {/* Main navigation bar */}
       <div className="bg-[#FFFFFF] h-[48px] px-3 py-2 lg:px-5 text-white flex justify-between items-center">
         {/* Left side - Menu and Brand */}
         <div className="flex items-center shrink-0">
-          <MenuIcon sx={{ color: "#5E5E5E" }} fontSize="small" />
+          <button
+            type="button"
+            onClick={notifyMenu}
+            aria-label="Menu"
+            title="Menu is disabled in this demo"
+            className="flex items-center cursor-pointer"
+          >
+            <MenuIcon sx={{ color: "#5E5E5E" }} fontSize="small" />
+          </button>
           <p className="text-[22px] ml-[20px] font-bold text-[#202020]">
             Avanzare
           </p>
@@ -61,7 +80,10 @@ const Navbar: React.FC<NavbarProps> = ({
       {/* Categories bar */}
       <div className="bg-[#F2F2F2] mt-[1px] h-[57px] text-white px-3 py-2 lg:px-8 flex items-center gap-8">
         {/* Beauty and Wellness */}
-        <div className="flex items-center hover:underline">
+        <div
+          className="flex items-center hover:underline cursor-pointer"
+          onClick={() => notifyPlaceholder(categories.beauty)}
+        >
           <p className="text-[15px] text-[#666] font-medium hover:underline">
             {categories.beauty}
           </p>
@@ -95,28 +117,40 @@ const Navbar: React.FC<NavbarProps> = ({
 */}
 
         {/* Grocery */}
-        <div className="flex items-center hover:underline">
+        <div
+          className="flex items-center hover:underline cursor-pointer"
+          onClick={() => notifyPlaceholder(categories.grocery)}
+        >
           <p className="text-[15px] text-[#666] font-medium hover:underline">
             {categories.grocery}
           </p>
         </div>
 
         {/* Office */}
-        <div className="flex items-center hover:underline">
+        <div
+          className="flex items-center hover:underline cursor-pointer"
+          onClick={() => notifyPlaceholder(categories.office)}
+        >
           <p className="text-[15px] text-[#666] font-medium hover:underline">
             {categories.office}
           </p>
         </div>
 
         {/* Lifestyle */}
-        <div className="flex items-center hover:underline">
+        <div
+          className="flex items-center hover:underline cursor-pointer"
+          onClick={() => notifyPlaceholder(categories.lifestyle)}
+        >
           <p className="text-[15px] text-[#666] font-medium hover:underline">
             {categories.lifestyle}
           </p>
         </div>
 
         {/* Last Call */}
-        <div className="flex items-center hover:underline">
+        <div
+          className="flex items-center hover:underline cursor-pointer"
+          onClick={() => notifyPlaceholder(categories.lastCall)}
+        >
           <p className="text-[15px] text-[#666] font-medium hover:underline">
             {categories.lastCall}
           </p>
