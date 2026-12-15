@@ -6,12 +6,12 @@
 
 ### Source
 
-- [Catalog Indexer](https://github.com/NVIDIA-AI-Blueprints/retail-shopping-assistant/tree/main/catalog_retriever) ([Apache-2.0](https://spdx.org/licenses/Apache-2.0.html))
-- [Catalog Retriever](https://github.com/NVIDIA-AI-Blueprints/retail-shopping-assistant/tree/main/catalog_retriever) ([Apache-2.0](https://spdx.org/licenses/Apache-2.0.html))
-- [Guardrails Service](https://github.com/NVIDIA-AI-Blueprints/retail-shopping-assistant/tree/main/guardrails) ([Apache-2.0](https://spdx.org/licenses/Apache-2.0.html))
-- [Memory Retriever](https://github.com/NVIDIA-AI-Blueprints/retail-shopping-assistant/tree/main/memory_retriever) ([Apache-2.0](https://spdx.org/licenses/Apache-2.0.html))
-- [Orchestrator](https://github.com/NVIDIA-AI-Blueprints/retail-shopping-assistant/tree/main/orchestrator) ([Apache-2.0](https://spdx.org/licenses/Apache-2.0.html))
-- [shopping-frontend](https://github.com/NVIDIA-AI-Blueprints/retail-shopping-assistant/tree/main/ui) ([Apache-2.0](https://spdx.org/licenses/Apache-2.0.html))
+- [Catalog Indexer](https://github.com/zialij0515-zlip/retail-shopping-assistant/tree/main/catalog_retriever) ([Apache-2.0](https://spdx.org/licenses/Apache-2.0.html))
+- [Catalog Retriever](https://github.com/zialij0515-zlip/retail-shopping-assistant/tree/main/catalog_retriever) ([Apache-2.0](https://spdx.org/licenses/Apache-2.0.html))
+- [Guardrails Service](https://github.com/zialij0515-zlip/retail-shopping-assistant/tree/main/guardrails) ([Apache-2.0](https://spdx.org/licenses/Apache-2.0.html))
+- [Memory Retriever](https://github.com/zialij0515-zlip/retail-shopping-assistant/tree/main/memory_retriever) ([Apache-2.0](https://spdx.org/licenses/Apache-2.0.html))
+- [Orchestrator](https://github.com/zialij0515-zlip/retail-shopping-assistant/tree/main/orchestrator) ([Apache-2.0](https://spdx.org/licenses/Apache-2.0.html))
+- [shopping-frontend](https://github.com/zialij0515-zlip/retail-shopping-assistant/tree/main/ui) ([Apache-2.0](https://spdx.org/licenses/Apache-2.0.html))
 
 ### Models
 
@@ -102,7 +102,7 @@
 - [pillow](https://pypi.org/project/pillow/) ([MIT-CMU](https://spdx.org/licenses/MIT-CMU.html))
 - [pillow](https://pypi.org/project/pillow/) ([MIT-CMU](https://spdx.org/licenses/MIT-CMU.html))
 - [propcache](https://pypi.org/project/propcache/) ([Apache-2.0](https://spdx.org/licenses/Apache-2.0.html))
-- [protobuf](https://pypi.org/project/protobuf/) ([3-Clause BSD License](https://spdx.org/licenses/3-ClauseBSDLicense.html))
+- [protobuf](https://pypi.org/project/protobuf/) ([BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html))
 - [pydantic](https://pypi.org/project/pydantic/) ([MIT](https://spdx.org/licenses/MIT.html))
 - [pydantic_core](https://pypi.org/project/pydantic_core/) ([MIT](https://spdx.org/licenses/MIT.html))
 - [pymilvus](https://pypi.org/project/pymilvus/) ([Apache-2.0](https://spdx.org/licenses/Apache-2.0.html))
